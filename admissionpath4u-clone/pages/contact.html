@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact - AdmissionSetu</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <span>Call: +91 99999 88888</span>
+          <span>Email: info@AdmissionSetu.com</span>
+        </div>
+        <div class="topbar-right">
+
+
+          <a class="btn btn-sm btn-outline" href="scholarship.html">Apply for Scholarship</a>
+          <a class="btn btn-sm" href="contact.html">Apply Now</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-inner">
+        <div class="logo">
+          <div class="logo-mark"><img src="../images/logo.svg" alt="AdmissionSetu" class="logo-mark-img" /></div>
+          <div class="logo-text">
+            <strong>AdmissionSetu</strong>
+            <span>India Study Hub</span>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="services.html">Services</a>
+          <a href="universities.html">Universities</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="menu-btn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>Talk to an Expert Counselor</h2>
+          <p>
+            Share your details and we will call you back within 24 hours. We are
+            here to help you make the right choice.
+          </p>
+          <div class="contact-cards">
+            <div class="card">
+              <h4>Phone</h4>
+              <p>+91 99999 88888</p>
+            </div>
+            <div class="card">
+              <h4>Email</h4>
+              <p>info@AdmissionSetu.com</p>
+            </div>
+            <div class="card">
+              <h4>Office</h4>
+              <p>Delhi | Noida | Jaipur | Lucknow</p>
+            </div>
+          </div>
+        </div>
+        <div class="card contact-form">
+          <h3>Request a Callback</h3>
+          <p class="muted">
+            Share your preferences and we will connect you with the right
+            counselor.
+          </p>
+          <form class="form-grid" id="callbackForm">
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" type="text" placeholder="Your full name" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input
+                id="phone"
+                type="tel"
+                placeholder="+91 9XXXX XXXXX"
+                required
+                pattern="^[0-9]{10,15}$"
+              />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="you@example.com"
+                pattern="^[A-Za-z0-9._%+-]+@gmail\\.com$"
+                title="Please enter a valid @gmail.com email"
+              />
+            </div>
+            <div class="field">
+              <label for="state">State</label>
+              <input id="state" type="text" placeholder="Your state" />
+            </div>
+            <div class="field">
+              <label for="course">Preferred Course</label>
+              <select id="course" required>
+                <option value="">Select course</option>
+                <option>MBA</option>
+                <option>B.Tech</option>
+                <option>BBA</option>
+                <option>BCA</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="level">Course Level</label>
+              <select id="level">
+                <option value="">Select level</option>
+                <option>UG</option>
+                <option>PG</option>
+                <option>Diploma</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="budget">Budget (per year)</label>
+              <select id="budget">
+                <option value="">Select budget range</option>
+                <option>Below 1 Lakh</option>
+                <option>1 - 2 Lakh</option>
+                <option>2 - 4 Lakh</option>
+                <option>4 - 6 Lakh</option>
+                <option>6+ Lakh</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="intake">Preferred Intake</label>
+              <select id="intake">
+                <option value="">Select intake</option>
+                <option>2026</option>
+                <option>2027</option>
+                <option>Later</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="time">Best Time to Call</label>
+              <select id="time">
+                <option value="">Select time</option>
+                <option>Morning (9am - 12pm)</option>
+                <option>Afternoon (12pm - 4pm)</option>
+                <option>Evening (4pm - 8pm)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mode">Counseling Mode</label>
+              <select id="mode">
+                <option value="">Select mode</option>
+                <option>Phone Call</option>
+                <option>WhatsApp</option>
+                <option>Video Call</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                placeholder="Tell us your preferences, exams, or any specific colleges."
+              ></textarea>
+            </div>
+            <div class="field full">
+              <label class="checkbox-row">
+                <input type="checkbox" id="consent" required />
+                I agree to be contacted by AdmissionSetu counselors.
+              </label>
+            </div>
+            <div class="field full">
+              <button type="submit" class="btn btn-primary">
+                Submit Request
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="logo">
+            <div class="logo-mark"><img src="../images/logo.svg" alt="AdmissionSetu" class="logo-mark-img" /></div>
+            <div class="logo-text">
+              <strong>AdmissionSetu</strong>
+              <span>India Study Hub</span>
+            </div>
+          </div>
+          <p>
+            Your trusted admission partner for UG, PG, and diploma programs.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="courses.html">Courses</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="refund.html">Refund Policy</a>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <p>Get updates on admissions and scholarships.</p>
+          <div class="newsletter">
+            <input type="email" placeholder="Your email" pattern="^[A-Za-z0-9._%+-]+@gmail\\.com$" title="Please enter a valid @gmail.com email" />
+            <button class="btn btn-sm">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Copyright 2026 AdmissionSetu</span>
+        <span>All Rights Reserved</span>
+      </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
+
+
